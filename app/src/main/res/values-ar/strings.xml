@@ -1,0 +1,23 @@
+<resources>
+
+    <string name="app_name">متجر الدراجات</string>
+
+    <string name="search_bike">ابحث عن دراجة</string>
+
+    <string name="see_all">عرض الكل</string>
+
+    <string name="add_to_cart">أضف إلى السلة</string>
+
+    <string name="buy_now">شراء الآن</string>
+
+    <string name="login">تسجيل الدخول</string>
+
+    <string name="register">إنشاء حساب</string>
+
+    <string name="cart">السلة</string>
+
+    <string name="home">الرئيسية</string>
+
+    <string name="profile">الملف الشخصي</string>
+
+</resources>

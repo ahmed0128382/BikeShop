@@ -1,0 +1,23 @@
+<resources>
+
+    <string name="app_name">Bike Shop</string>
+
+    <string name="search_bike">Search Bike</string>
+
+    <string name="see_all">See All</string>
+
+    <string name="add_to_cart">Add to Cart</string>
+
+    <string name="buy_now">Buy Now</string>
+
+    <string name="login">Login</string>
+
+    <string name="register">Register</string>
+
+    <string name="cart">Cart</string>
+
+    <string name="home">Home</string>
+
+    <string name="profile">Profile</string>
+
+</resources>
